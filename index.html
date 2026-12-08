@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nhập điểm thi - VA Schools</title>
+<meta name="theme-color" content="#9A0036">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<style>
+/* Trang khoi dong: nhung web app Apps Script vao khung, tranh loi "unable to open the file"
+   khi trinh duyet dang dang nhap nhieu tai khoan Google. Khong chua du lieu hoc sinh. */
+html,body{margin:0;height:100%;background:#f6f4f5;font-family:"Reddit Sans",-apple-system,"Segoe UI",Arial,sans-serif}
+iframe{position:fixed;inset:0;width:100%;height:100%;border:0}
+.du-phong{position:fixed;right:12px;bottom:10px;font-size:12px;color:#6b6468;background:rgba(255,255,255,.9);padding:4px 10px;border-radius:8px}
+.du-phong a{color:#1750B5}
+</style>
+<script src="config.js"></script>
+</head>
+<body>
+<iframe id="app" title="Nhập điểm thi" allow="clipboard-read; clipboard-write"></iframe>
+<div class="du-phong">Trang không hiện? <a id="moRieng" target="_blank" rel="noopener">Mở trong tab mới</a></div>
+<script>
+var u = window.EXEC_URL;
+document.getElementById('app').src = u;
+document.getElementById('moRieng').href = u;
+</script>
+</body>
+</html>
